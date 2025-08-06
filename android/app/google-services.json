@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "300058742748",
+    "project_id": "balloonixrisetothetop",
+    "storage_bucket": "balloonixrisetothetop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300058742748:android:750f706115afde32b48919",
+        "android_client_info": {
+          "package_name": "com.balllooniixrisetothetop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0VeYfqdvcf3JhEx8-bHy2DhI3iDH99SM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300058742748:android:904a89da85c1b97db48919",
+        "android_client_info": {
+          "package_name": "com.balloonixfeatherfliigght"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0VeYfqdvcf3JhEx8-bHy2DhI3iDH99SM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300058742748:android:43ff3a347e6d7451b48919",
+        "android_client_info": {
+          "package_name": "com.baloonixrisetotheskyy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0VeYfqdvcf3JhEx8-bHy2DhI3iDH99SM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
